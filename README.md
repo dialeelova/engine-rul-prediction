@@ -49,7 +49,7 @@ src/lstm_model.py LSTM deep learning model
 src/insights.py Error analysis and maintenance policy simulation
 
 
-## How to Run: 
+## How to Run
 
 ```bash
 pip install pandas numpy scikit-learn xgboost torch matplotlib seaborn
